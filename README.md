@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ShareShift - AI Advertising Platform
 
-## Getting Started
+A production-ready landing page for ShareShift, a futuristic AI video advertising startup.
 
-First, run the development server:
+## 🧠 Design Philosophy
+The design follows a "Dark Futurism" aesthetic, prioritizing:
+- **Immersion**: Deep black backgrounds (`#000000`) with high-contrast white accents.
+- **Motion**: Every element has an entrance animation or hover state using `framer-motion`.
+- **Depth**: Glassmorphism (`backdrop-blur`) and layered glow effects create a 3D feel without heavy WebGL overhead.
+- **Typography**: `Outfit` for headings (modern, geometric) and `Inter` for readability.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🛠 Tech Stack
+- **Framework**: Next.js 16 (App Router)
+- **Styling**: Tailwind CSS v4
+- **Animation**: Framer Motion
+- **Icons**: Lucide React
+- **Fonts**: Google Fonts (Outfit, Inter)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Getting Started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Install dependencies**:
+   ```bash
+   npm install
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
 
-## Learn More
+3. **Open [http://localhost:3000](http://localhost:3000)** with your browser to see the result.
 
-To learn more about Next.js, take a look at the following resources:
+## 📱 Responsiveness
+The application is fully responsive, optimized for:
+- Mobile (320px+)
+- Tablet (768px+)
+- Desktop (1024px+)
+- Ultrawide (1440px+)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## ⚡ Optimization
+- Fonts are optimized with `next/font`.
+- Animations are GPU-accelerated where possible.
+- No heavy assets or blocking scripts.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📂 Project Structure
+- `src/components`: Reusable UI components.
+- `src/components/ui`: Primitive components (Button, etc).
+- `src/app`: App Router pages and layouts.
+- `src/app/globals.css`: Tailwind v4 theme configuration.
